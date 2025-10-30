@@ -1,0 +1,22 @@
+{
+  "name": "Previsiones Oleaje CV",
+  "short_name": "Surf CV",
+  "description": "Previsiones de oleaje para la Comunidad Valenciana",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1e3c72",
+  "theme_color": "#1e3c72",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "surf.png",
+      "sizes": "629x1131",
+      "type": "image/png"
+    }
+  ]
+}
